@@ -178,20 +178,11 @@ const firebaseConfig = {
 
 4. **IMPORTANTE**: Agrega `.env` a tu `.gitignore`
 
-## 📸 Capturas
-
-(Aquí puedes agregar capturas de pantalla de tu aplicación)
-
 ## 👤 Autor
 
 Lucio Brandoni
 
 ## 📄 Licencia
 
-Este proyecto fue creado como parte del curso de React en Coderhouse.
+Este proyecto fue creado para aplicar lo enseñado en el  curso de React en Coderhouse.
 
-## 🙏 Agradecimientos
-
-- Coderhouse
-- Profesor/a y tutores del curso
-- Compañeros de clase
