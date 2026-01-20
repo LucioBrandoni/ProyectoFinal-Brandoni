@@ -1,0 +1,9 @@
+/* Estilos globales del proyecto */
+body {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Montserrat', Arial, Helvetica, sans-serif;
+  background: #fff;
+  color: #232323;
+}

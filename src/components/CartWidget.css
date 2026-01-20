@@ -1,0 +1,31 @@
+
+.cart-widget {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-left: 1rem;
+  cursor: pointer;
+  text-decoration: none;
+  transition: transform 0.2s;
+}
+
+.cart-widget:hover {
+  transform: scale(1.1);
+}
+
+.cart-widget__icon {
+  font-size: 1.8rem;
+}
+
+
+.cart-widget__badge {
+  position: static;
+  margin-left: 6px;
+  background: #00bcd4;
+  color: #fff;
+  border-radius: 50%;
+  padding: 2px 7px;
+  font-size: 0.9rem;
+  font-weight: bold;
+}

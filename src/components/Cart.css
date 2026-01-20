@@ -1,0 +1,129 @@
+.cart {
+  max-width: 900px;
+  margin: 2rem auto;
+  padding: 2rem;
+}
+
+.cart--empty {
+  text-align: center;
+  padding: 4rem 2rem;
+}
+
+.cart--empty h2 {
+  color: #333;
+  margin-bottom: 1rem;
+}
+
+.cart--empty p {
+  color: #666;
+  margin-bottom: 2rem;
+}
+
+.cart__back-button,
+.cart__continue-shopping {
+  display: inline-block;
+  padding: 0.75rem 1.5rem;
+  background: #3193bb;
+  color: white;
+  text-decoration: none;
+  border-radius: 8px;
+  transition: background 0.2s;
+  margin-top: 1rem;
+}
+
+.cart__back-button:hover,
+.cart__continue-shopping:hover {
+  background: #2a7a9b;
+}
+
+.cart__title {
+  font-size: 2rem;
+  color: #333;
+  margin-bottom: 2rem;
+  text-align: center;
+}
+
+.cart__items {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+
+.cart__summary {
+  background: white;
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  margin-bottom: 1rem;
+}
+
+.cart__total {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 1.5rem;
+  font-weight: 600;
+  margin-bottom: 1.5rem;
+  padding-bottom: 1rem;
+  border-bottom: 2px solid #eee;
+}
+
+.cart__total-price {
+  color: #3193bb;
+}
+
+.cart__actions {
+  display: flex;
+  gap: 1rem;
+  justify-content: flex-end;
+}
+
+.cart__clear-button,
+.cart__checkout-button {
+  padding: 0.75rem 1.5rem;
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.cart__clear-button {
+  background: #f1f2f6;
+  color: #333;
+}
+
+.cart__clear-button:hover {
+  background: #dfe4ea;
+}
+
+.cart__checkout-button {
+  background: #2ecc71;
+  color: white;
+}
+
+.cart__checkout-button:hover {
+  background: #27ae60;
+}
+
+.cart__continue-shopping {
+  display: block;
+  text-align: center;
+}
+
+@media (max-width: 600px) {
+  .cart {
+    padding: 1rem;
+  }
+
+  .cart__actions {
+    flex-direction: column;
+  }
+
+  .cart__clear-button,
+  .cart__checkout-button {
+    width: 100%;
+  }
+}
