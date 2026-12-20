@@ -24,8 +24,8 @@ Proyecto final del curso de React en Coderhouse. Una aplicación de e-commerce d
 
 1. Clona el repositorio:
 ```bash
-git clone https://github.com/LucioBrandoni/NavegaLasRutas-Brandoni.git
-cd NavegaLasRutas+Brandoni
+git clone https://github.com/LucioBrandoni/ProyectoFinal-Brandoni.git
+cd ProyectoFinal-Brandoni
 ```
 
 2. Instala las dependencias:
